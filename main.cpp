@@ -17,7 +17,7 @@ array<array<int, 9>, 9> sudoku = {{ // Initial Sudoku puzzle
     {4, 0, 0, 8, 0, 3, 0, 0, 1},
     {7, 0, 0, 0, 2, 0, 0, 0, 6},
     {0, 6, 0, 0, 0, 0, 2, 8, 0},
-    {0, 0, 0, 4, 1, 9 ,0 ,0 ,5},
+    {0, 0, 0, 4, 1, 9, 0, 0, 5},
     {0, 0, 0, 0, 8, 0, 0, 7, 9}
 }};
 
@@ -74,6 +74,7 @@ bool validChecker(int row, int column, int number) {
 }
 
 int main() {
+    cout << "By: (ProgTerminal) Shadrack Vithanage Don\n" << endl;
     cout << "Welcome to the Sudoku Solver!" << endl;
     cout << "You can input your own Sudoku puzzle or use the default one." << endl;
     cout << "Would you like to input your own puzzle? (y/n): ";
